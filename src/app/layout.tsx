@@ -5,7 +5,7 @@ import NavBar from "./components/NavBar";
 import Footer from "./components/Footer";
 
 export const metadata: Metadata = {
-	metadataBase: new URL("https://craftdle.hu"),
+	metadataBase: new URL("https://craftdle.com"),
 	title: "Craftdle",
 	description:
 		"Craftdle is the premier Minecraft-inspired Wordle puzzle game. Challenge yourself daily with crafting riddles across multiple game modes on any device.",
@@ -34,13 +34,13 @@ export const metadata: Metadata = {
 		title: "Craftdle",
 		description:
 			"Play Craftdle, the top Minecraft-based Wordle-style crafting puzzle game. Unlock collectibles, earn achievements, and keep your streak alive!",
-		url: "https://craftdle.hu",
+		url: "https://craftdle.com",
 		siteName: "Craftdle",
-		images: [{ url: "https://craftdle.hu/opreview.png" }],
+		images: [{ url: "https://craftdle.com/opreview.png" }],
 		type: "website",
 	},
 	alternates: {
-		canonical: "https://craftdle.hu/",
+		canonical: "https://craftdle.com/",
 	},
 	verification: {
 		google: "UsJ5_1yXJd68Wo-khNecqye_L5d-_tux0A4XWORieZs",
@@ -62,13 +62,13 @@ export default function RootLayout({
 						"name": "Craftdle",
 						"alternateName": [
 							"Craftdle",
-							"craftdle.hu",
-							"Craftdle.hu",
+							"craftdle.com",
+							"craftdle.com",
 							"Minecraft Wordle",
 							"Crafting Riddle",
 							"Crafting Puzzle"
 						],
-						"url": "https://craftdle.hu/",
+						"url": "https://craftdle.com/",
 						"description": "Craftdle is a Minecraft-inspired Wordle-style crafting puzzle game, similar to Craftle or Minecraftle."
 					})}
 				</Script>
@@ -76,9 +76,9 @@ export default function RootLayout({
 					{JSON.stringify({
 						"@context": "https://schema.org",
 						"@type": "Organization",
-						"url": "https://craftdle.hu/",
+						"url": "https://craftdle.com/",
 						"name": "Craftdle",
-						"logo": "https://craftdle.hu/imgs/android-chrome-192x192.png",
+						"logo": "https://craftdle.com/imgs/android-chrome-192x192.png",
 						"sameAs": [
 							"https://www.youtube.com/@craftdle",
 							"https://www.instagram.com/craftdle.hu",
